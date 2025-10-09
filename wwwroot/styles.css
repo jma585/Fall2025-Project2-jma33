@@ -1,0 +1,103 @@
+#page_title_cont {
+    display: flex;
+    padding-top: 20px;
+    margin: auto;
+    justify-content: center;
+    text-align: center;
+}
+#page_title {
+    display: flex;
+    margin: 0px;
+    width: fit-content;
+    cursor: pointer;
+    color: white;
+    font-size: 3.5em;
+    text-shadow: 0 0 10px rgba(0, 136, 255, 0.8),
+                0 0 20px rgba(0, 213, 255, 0.6);
+    justify-content: center;
+    
+}
+#query_area {
+    display: flex;
+    justify-content: center;
+    text-align: justify;
+    margin-bottom: 20px;
+
+}
+#query {
+    width: 500px;
+    padding: 5px;
+    margin-top: 20px;
+}
+.button-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+label {
+    color: white;
+}
+
+#time {
+    text-align: center;
+    font-size: x-large;
+}
+
+.ui-dialog-title {
+    text-align: center;
+}
+.ui-tooltip {
+    font-size: 12px;
+}
+.ui-dialog .ui-dialog-content {
+    padding: 0;
+}
+
+body {
+    background: url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8dW5pdmVyc2V8ZW58MHx8MHx8fDA%3D');
+    height: 85vh;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+.result-div {
+    width: 60%;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: rgb(20, 20, 20);
+}
+
+.result-title {
+    margin: 0;
+    font-size: 25px;
+    font-weight: 500;
+    line-height: 1.4;
+    padding: 0;
+}
+
+.result-title a {
+    color: rgb(92, 190, 251);
+}
+
+.result-title a:hover {
+    color: rgb(52, 246, 249);
+}
+
+.result-title a:visited {
+    color: #3848fa;
+}
+
+.result-link {
+    color: rgb(144, 164, 176);
+    font-size: 16px;
+}
+
+.result-snippet {
+    font-size: 14px;
+    color: #c7c7c7;
+    line-height: 1.6;
+    margin: 8px 0;
+    padding: 0;
+}
